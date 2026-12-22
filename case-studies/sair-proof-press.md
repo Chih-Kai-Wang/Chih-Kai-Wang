@@ -46,9 +46,9 @@ The work connects search, certificate replay, budget management, file identity
 and cautious reporting. Negative results stay in the public research timeline,
 so anyone can still read how a failed experiment went.
 
-The records show coverage of the released inputs. They do not include a private
-score or rank published by the organizers. The portal's participation readback
-records that a submission was delivered, not that it scored well. The full
-private research history is not part of this public companion. The
+On the main leaderboard that the organizers published on October 4, 2026, all
+four solvers scored 193 of 200. The highest placed was 14th of 294 teams, tied
+with others on the same score. The records here cover the released inputs and
+are separate from that result. The full private research history is not part of this public companion. The
 [claim boundaries](https://github.com/Chih-Kai-Wang/sair-stage2-proof-press/blob/main/docs/claim-boundaries.md)
 document lists what these records do and do not support.
