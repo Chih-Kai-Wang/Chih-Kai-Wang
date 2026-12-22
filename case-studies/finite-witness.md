@@ -1,6 +1,6 @@
 # Finite Witness: make a counterexample inspectable
 
-[Live workbench](https://chih-kai-wang.github.io/finite-witness-webmcp/) · [Source](https://github.com/Chih-Kai-Wang/finite-witness-webmcp) · [CV](../cv/CV.md)
+[Live workbench](https://chih-kai-wang.github.io/finite-witness-webmcp/) · [Source](https://github.com/Chih-Kai-Wang/finite-witness-webmcp) · [CV](../cv/Chih-Kai-Wang-CV.pdf)
 
 Finite Witness is a browser workbench for testing conjectures about finite graphs. When a claim fails, it returns the graph that breaks it and the properties that show why that graph is a counterexample. A person using the page and an agent using WebMCP drive the same application.
 
